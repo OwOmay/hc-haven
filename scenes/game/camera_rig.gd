@@ -16,13 +16,14 @@ var hold_distance: float = .7
 
 func _input(event : InputEvent) -> void:
 	if event is InputEventMouseButton:
-		event as InputEventMouseButton
+		#event as InputEventMouseButton
 		if event.pressed:
 			match event.button_index:
 				MOUSE_BUTTON_WHEEL_UP:
 					hold_distance += 0.1
 				MOUSE_BUTTON_WHEEL_DOWN:
 					hold_distance -= 0.1
+				
 					
 func _unhandled_input(event):
 	if event is InputEventMouseMotion:

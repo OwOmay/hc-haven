@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Paper_Napkin_01_normalogl.jpg-d78b50d1f66c51e
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

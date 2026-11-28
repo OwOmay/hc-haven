@@ -13,7 +13,7 @@ config_version=5
 config/name="hc-haven"
 run/main_scene="uid://bs4x53l3k3g2s"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://6wg1svrrmuj5"
 
 [autoload]
 

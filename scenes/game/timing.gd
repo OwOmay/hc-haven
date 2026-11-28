@@ -10,7 +10,6 @@ var cameraShakeNoise : FastNoiseLite
 
 
 
-
 var previous_shown := false
 
 func _revert() -> void:
@@ -39,10 +38,10 @@ func _disable() -> void:
 		child.process_mode = Node.PROCESS_MODE_DISABLED
 
 
-func StartCameraShake(intensity: float):
-	var cameraOffset = cameraShakeNoise.get_noise_1d(Time.get_ticks_msec()) * intensity
-	camera3D.h_offset = cameraOffset
-	camera3D.v_offset = cameraOffset
+#func StartCameraShake(intensity: float):
+	#var cameraOffset = cameraShakeNoise.get_noise_1d(Time.get_ticks_msec()) * intensity
+	#camera3D.h_offset = cameraOffset
+	#camera3D.v_offset = cameraOffset
 	
 	
 
@@ -60,7 +59,7 @@ func _process(_delta: float) -> void:
 				last_shake_time = now
 				var camera_tween = get_tree().create_tween()
 				camera_tween.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
-				camera_tween.tween_method(StartCameraShake, 0.04, 0.0, 0.20)
+				#camera_tween.tween_method(StartCameraShake, 0.04, 0.0, 0.20)
 			
 		var space_state := get_world_2d().direct_space_state
 		var query := PhysicsShapeQueryParameters2D.new()
