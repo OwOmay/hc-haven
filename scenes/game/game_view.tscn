@@ -197,20 +197,33 @@ shader_parameter/sketch = ExtResource("21_1a4tb")
 
 [sub_resource type="Animation" id="Animation_3ne1j"]
 resource_name = "Insert tape"
+<<<<<<< HEAD
 tracks/0/type = "scale_3d"
+=======
+tracks/0/type = "position_3d"
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/path = NodePath("RigidBody3D2")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
+<<<<<<< HEAD
 tracks/0/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.39869282, 1, 1, 1, 1)
 tracks/1/type = "position_3d"
+=======
+tracks/0/keys = PackedFloat32Array(0, 1, 1.2630277, -0.803821, -0.28159332, 0.4, 1, 0.4178092, -0.8085197, -0.28159332)
+tracks/1/type = "scale_3d"
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/path = NodePath("RigidBody3D2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
+<<<<<<< HEAD
 tracks/1/keys = PackedFloat32Array(0, 1, 1.2630277, -0.803821, -0.28159332, 0.4, 1, 0.4178092, -0.8085197, -0.28159332)
+=======
+tracks/1/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.39869282, 1, 1, 1, 1)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 
 [sub_resource type="Animation" id="Animation_akqal"]
 length = 0.001
@@ -238,13 +251,18 @@ tracks/0/enabled = true
 tracks/0/path = NodePath("RigidBody3D")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
+<<<<<<< HEAD
 tracks/0/keys = PackedFloat32Array(0, 1, 0.8534324, 0.4284925, 0.030327737, 0.14, 1, 1.0603933, 0.4341836, 0.030327737, 0.25, 1, 1.118918, 0.4139424, 0.030327737, 0.27, 1, 1.0351403, 0.41277838, 0.030327737, 0.29, 1, 1.1151915, 0.38760054, 0.030327737, 0.5566667, 1, 1.0436118, 0.051895738, 0.030327737, 0.6566667, 1, 1.0436118, 0.061002344, 0.030327737, 0.8, 1, 1.0436118, 0.055303812, 0.030327737)
+=======
+tracks/0/keys = PackedFloat32Array(0, 1, 1.0436118, 1.2970525, 0.030327737, 0.5566667, 1, 1.0436118, 0.051895738, 0.030327737, 0.6566667, 1, 1.0436118, 0.061002344, 0.030327737, 0.8, 1, 1.0436118, 0.055303812, 0.030327737)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 tracks/1/type = "scale_3d"
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/path = NodePath("RigidBody3D")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
+<<<<<<< HEAD
 tracks/1/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.14, 1, 0.9999999, 0.99999994, 0.9999999, 0.25, 1, 0.9999999, 0.99999994, 0.9999998, 0.27, 1, 1, 0.99999994, 0.99999994, 0.29, 1, 1, 0.9999999, 0.9999999, 0.5566667, 1, 1, 1, 1, 0.6566667, 1, 1, 1, 1, 0.8, 1, 1, 1, 1)
 tracks/2/type = "rotation_3d"
 tracks/2/imported = false
@@ -253,6 +271,9 @@ tracks/2/path = NodePath("RigidBody3D")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = PackedFloat32Array(0, 1, -0.01187596, 0.70700705, 0.011875939, 0.70700705, 0.14, 1, 0.25603202, 0.6591264, -0.25603196, 0.6591264, 0.25, 1, 0.4417634, 0.5521278, -0.44176334, 0.55212784, 0.29, 1, 0.5000335, 0.4999665, -0.5000335, 0.4999665)
+=======
+tracks/1/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.5566667, 1, 1, 1, 1, 0.6566667, 1, 1, 1, 1, 0.8, 1, 1, 1, 1)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_h3675"]
 _data = {
@@ -262,7 +283,11 @@ _data = {
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q4i1q"]
+<<<<<<< HEAD
 size = Vector3(0.7958858, 0.14735413, 0.68408203)
+=======
+size = Vector3(0.84176636, 0.23025513, 0.7402344)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_oot76"]
 size = Vector3(8.8719635, 0.9829407, 14.436523)
@@ -757,7 +782,11 @@ light_bake_mode = 0
 light_cull_mask = 4294966280
 
 [node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1627080830]
+<<<<<<< HEAD
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.0436118, 0.50417876, 0.030327737)
+=======
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 1.0436118, 0.055303812, 0.030327737)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 physics_material_override = SubResource("PhysicsMaterial_pcfsm")
 gravity_scale = 0.0
 
@@ -773,7 +802,11 @@ mesh = SubResource("PlaneMesh_1a4tb")
 surface_material_override/0 = SubResource("ShaderMaterial_mrysl")
 
 [node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=622879680]
+<<<<<<< HEAD
 transform = Transform3D(0.9999863, -0.0052360375, -1.509958e-07, -0.0052360375, -0.9999863, 0, -1.5099373e-07, 7.906197e-10, -1, 0.88687134, 0.4446224, 0.09432311)
+=======
+transform = Transform3D(0.9999863, -0.0052360375, -1.509958e-07, -0.0052360375, -0.9999863, 0, -1.5099373e-07, 7.906197e-10, -1, 1.2630277, -0.803821, -0.28159332)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 physics_material_override = SubResource("PhysicsMaterial_hh0oa")
 gravity_scale = 0.0
 
@@ -815,7 +848,11 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_h3675")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D4" unique_id=699228686]
+<<<<<<< HEAD
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.042291403, 0.03664881, 0.051227152)
+=======
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06523156, -0.0048016906, 0.02315098)
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 shape = SubResource("BoxShape3D_q4i1q")
 
 [node name="EntryPoint" type="Marker3D" parent="Area3D4" unique_id=212747116]
@@ -878,7 +915,10 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 1.5927677, -3.7699046, -1.
 script = ExtResource("6_8usey")
 
 [node name="RWND_Collision" type="CollisionShape3D" parent="Blender CRT TV Table Plastic & Walnutglb/Area3D" unique_id=1061814145]
+<<<<<<< HEAD
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.018469244, -0.04206392)
+=======
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
 shape = SubResource("BoxShape3D_stlee")
 
 [node name="Area3D2" type="Area3D" parent="Blender CRT TV Table Plastic & Walnutglb" unique_id=301330932]

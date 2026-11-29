@@ -2,18 +2,32 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<<< HEAD:scenes/game/Untitled Design.png.import
 uid="uid://dmaljvvfj3j27"
 path.s3tc="res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.s3tc.ctex"
 path.etc2="res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.etc2.ctex"
+========
+uid="uid://d1j47346kth0r"
+path.s3tc="res://.godot/imported/Button-CRT-TV_Test (5)_CRT TV Texture.png-6ed50dd4aeeef1ee508d2dcccbf5ca52.s3tc.ctex"
+path.etc2="res://.godot/imported/Button-CRT-TV_Test (5)_CRT TV Texture.png-6ed50dd4aeeef1ee508d2dcccbf5ca52.etc2.ctex"
+>>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:scenes/game/Wood051_2K-PNG/Button-CRT-TV_Test (5)_CRT TV Texture.png.import
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
+generator_parameters={
+"md5": "a133786c820525c4552ab2e2ee7da485"
+}
 
 [deps]
 
+<<<<<<<< HEAD:scenes/game/Untitled Design.png.import
 source_file="res://scenes/game/Untitled Design.png"
 dest_files=["res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.s3tc.ctex", "res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.etc2.ctex"]
+========
+source_file="res://scenes/game/Wood051_2K-PNG/Button-CRT-TV_Test (5)_CRT TV Texture.png"
+dest_files=["res://.godot/imported/Button-CRT-TV_Test (5)_CRT TV Texture.png-6ed50dd4aeeef1ee508d2dcccbf5ca52.s3tc.ctex", "res://.godot/imported/Button-CRT-TV_Test (5)_CRT TV Texture.png-6ed50dd4aeeef1ee508d2dcccbf5ca52.etc2.ctex"]
+>>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:scenes/game/Wood051_2K-PNG/Button-CRT-TV_Test (5)_CRT TV Texture.png.import
 
 [params]
 

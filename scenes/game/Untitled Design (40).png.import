@@ -2,9 +2,15 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<<< HEAD:scenes/game/Untitled Design (40).png.import
 uid="uid://chsq3qkrx2u4w"
 path.s3tc="res://.godot/imported/Untitled Design (40).png-f196b12b2f2ea0218a3ea83c0f8f3382.s3tc.ctex"
 path.etc2="res://.godot/imported/Untitled Design (40).png-f196b12b2f2ea0218a3ea83c0f8f3382.etc2.ctex"
+========
+uid="uid://dmaljvvfj3j27"
+path.s3tc="res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.s3tc.ctex"
+path.etc2="res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.etc2.ctex"
+>>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:scenes/game/Untitled Design.png.import
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +18,13 @@ metadata={
 
 [deps]
 
+<<<<<<<< HEAD:scenes/game/Untitled Design (40).png.import
 source_file="res://scenes/game/Untitled Design (40).png"
 dest_files=["res://.godot/imported/Untitled Design (40).png-f196b12b2f2ea0218a3ea83c0f8f3382.s3tc.ctex", "res://.godot/imported/Untitled Design (40).png-f196b12b2f2ea0218a3ea83c0f8f3382.etc2.ctex"]
+========
+source_file="res://scenes/game/Untitled Design.png"
+dest_files=["res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.s3tc.ctex", "res://.godot/imported/Untitled Design.png-ab18f7cd1f68710b4bd6a607f72cc232.etc2.ctex"]
+>>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:scenes/game/Untitled Design.png.import
 
 [params]
 

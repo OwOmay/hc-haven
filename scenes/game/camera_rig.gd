@@ -66,6 +66,9 @@ func aim_ray_at_mouse():
 	grab_ray.global_position = ray_origin
 	grab_ray.target_position = grab_ray.to_local(ray_origin + ray_direction * 1000.0)
 	grab_ray.force_raycast_update()
+<<<<<<< HEAD
 
 
 	
+=======
+>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c
