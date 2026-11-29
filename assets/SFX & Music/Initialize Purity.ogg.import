@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cjetcg65gi5hj"
+path="res://.godot/imported/Initialize Purity.ogg-07174fc826b50a984c80de13b1eedd9d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/SFX & Music/Initialize Purity.ogg"
+dest_files=["res://.godot/imported/Initialize Purity.ogg-07174fc826b50a984c80de13b1eedd9d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

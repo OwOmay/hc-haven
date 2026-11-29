@@ -44,7 +44,7 @@ layout_mode = 2
 focus_neighbor_bottom = NodePath("../Editor")
 focus_next = NodePath("../Editor")
 focus_previous = NodePath("../Editor")
-text = "> Play"
+text = "INSERT TAPE"
 flat = true
 alignment = 0
 
@@ -53,7 +53,7 @@ layout_mode = 2
 focus_neighbor_top = NodePath("../Play")
 focus_next = NodePath("../Play")
 focus_previous = NodePath("../Play")
-text = "> Editor"
+text = "   > Editor"
 flat = true
 alignment = 0
 

@@ -5,9 +5,11 @@ var was_rewinding := false
 
 func _on_mouse_entered() -> void:
 	mouseIsHovering = true
+	Input.set_default_cursor_shape(Input.CURSOR_POINTING_HAND)
 
 func _on_mouse_exited() -> void:
 	mouseIsHovering = false
+	Input.set_default_cursor_shape(Input.CURSOR_ARROW)
 
 func _ready() -> void:
 	mouse_entered.connect(_on_mouse_entered)
@@ -23,7 +25,7 @@ func _process(delta: float) -> void:
 		else:
 			GlobalVars.current_time = GlobalVars.unlocked_start
 		if is_equal_approx(GlobalVars.current_time, GlobalVars.unlocked_start):
-			GlobalAudio.get_child(0).play()
+			GlobalAudio.get_node("RWND").play()
 	elif was_rewinding:
 		GlobalVars.time_mod = 0
 		was_rewinding = false

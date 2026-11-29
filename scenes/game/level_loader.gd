@@ -17,3 +17,4 @@ func _load_level() -> void:
 
 func _ready() -> void:
 	_load_level()
+#This is a script for life!

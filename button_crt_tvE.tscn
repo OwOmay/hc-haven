@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bfxc2phq0050x"]
+
+[ext_resource type="PackedScene" uid="uid://2kj60c6nbg08" path="res://scenes/game/Wood051_2K-PNG/Button-CRT-TV.glb" id="1_q8cq2"]
+
+[node name="Button-CRT-TV" unique_id=706400249 instance=ExtResource("1_q8cq2")]
+
+[node name="Cube_001" parent="." index="0" unique_id=632661529]
+layers = 256
+
+[node name="Cube_003" parent="." index="1" unique_id=966841995]
+layers = 256

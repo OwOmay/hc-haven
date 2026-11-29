@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c1y5bk3yblbab"
+path="res://.godot/imported/Injustice Parables.ogg-f3deebc5c9c262fbffea4997f69f3c6d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/SFX & Music/Injustice Parables.ogg"
+dest_files=["res://.godot/imported/Injustice Parables.ogg-f3deebc5c9c262fbffea4997f69f3c6d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

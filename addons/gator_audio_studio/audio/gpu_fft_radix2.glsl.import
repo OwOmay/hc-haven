@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://43lwr0nal0hk"
+path="res://.godot/imported/gpu_fft_radix2.glsl-e431e760064f28427d9d04c59fd329da.res"
+
+[deps]
+
+source_file="res://gator_audio_studio/audio/gpu_fft_radix2.glsl"
+dest_files=["res://.godot/imported/gpu_fft_radix2.glsl-e431e760064f28427d9d04c59fd329da.res"]
+
+[params]
+
