@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://blgyfm0o42sp4"
+path="res://.godot/imported/universfield-bubble-pop-08-351339 (mp3cut.net).mp3-08358eb67b94efff49ef83f28bfb90b6.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX & Music/universfield-bubble-pop-08-351339 (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/universfield-bubble-pop-08-351339 (mp3cut.net).mp3-08358eb67b94efff49ef83f28bfb90b6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

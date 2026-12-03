@@ -145,6 +145,7 @@ collision_mask = 4
 shape = SubResource("RectangleShape2D_c6soh")
 
 [node name="NewPiskel3_png" type="Sprite2D" parent="Rooms/0_0" unique_id=378951255]
+visible = false
 light_mask = 32
 visibility_layer = 32
 position = Vector2(316, 358)

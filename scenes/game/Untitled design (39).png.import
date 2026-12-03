@@ -2,32 +2,18 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<<< HEAD:scenes/game/Untitled design (39).png.import
 uid="uid://da1jld3gtwfsm"
 path.s3tc="res://.godot/imported/Untitled design (39).png-e0e06f94535db0c56510d1aba7e78973.s3tc.ctex"
 path.etc2="res://.godot/imported/Untitled design (39).png-e0e06f94535db0c56510d1aba7e78973.etc2.ctex"
-========
-uid="uid://0bcqg1ipbnvh"
-path.s3tc="res://.godot/imported/retro_vhs_tape_game_ready (3)_1.png-5f214fcbe6db53057d73c2ccc31b9bfb.s3tc.ctex"
-path.etc2="res://.godot/imported/retro_vhs_tape_game_ready (3)_1.png-5f214fcbe6db53057d73c2ccc31b9bfb.etc2.ctex"
->>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:retro_vhs_tape_game_ready (3)_1.png.import
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "3381bfed6cd0d37b875ecfeaa4bab3b4"
-}
 
 [deps]
 
-<<<<<<<< HEAD:scenes/game/Untitled design (39).png.import
 source_file="res://scenes/game/Untitled design (39).png"
 dest_files=["res://.godot/imported/Untitled design (39).png-e0e06f94535db0c56510d1aba7e78973.s3tc.ctex", "res://.godot/imported/Untitled design (39).png-e0e06f94535db0c56510d1aba7e78973.etc2.ctex"]
-========
-source_file="res://retro_vhs_tape_game_ready (3)_1.png"
-dest_files=["res://.godot/imported/retro_vhs_tape_game_ready (3)_1.png-5f214fcbe6db53057d73c2ccc31b9bfb.s3tc.ctex", "res://.godot/imported/retro_vhs_tape_game_ready (3)_1.png-5f214fcbe6db53057d73c2ccc31b9bfb.etc2.ctex"]
->>>>>>>> 70acf07bb47110a620c15c86a3792cfb3bca622c:retro_vhs_tape_game_ready (3)_1.png.import
 
 [params]
 

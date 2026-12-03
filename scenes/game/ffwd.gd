@@ -19,7 +19,7 @@ func _process(delta: float) -> void:
 	if (((mouseIsHovering && Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT)) or Input.is_action_pressed("ffwd")) and GlobalVars.current_time < GlobalVars.unlocked_end - 0.01) and not GlobalVars.cancel_move:
 		GlobalVars.time_mod = 1
 		was_forward = true
-		#$"../vcr/SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 64)
+		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 64)
 		if GlobalVars.current_time + GlobalVars.time_step * delta <= GlobalVars.unlocked_end:
 			GlobalVars.current_time += GlobalVars.time_step * delta
 		else:
@@ -29,4 +29,4 @@ func _process(delta: float) -> void:
 	elif was_forward:
 		GlobalVars.time_mod = 0
 		was_forward = false
-		#$"../vcr/SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 8)
+		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 8)

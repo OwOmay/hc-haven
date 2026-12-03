@@ -32,12 +32,13 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -34.0
-offset_top = -112.0
-offset_right = 34.0
-offset_bottom = -46.0
+offset_left = -74.999985
+offset_top = -59.54785
+offset_right = 30.0
+offset_bottom = 6.4521484
 grow_horizontal = 2
 grow_vertical = 0
+scale = Vector2(1.5, 1.5)
 
 [node name="Play" type="Button" parent="VBoxContainer" unique_id=1894448433]
 layout_mode = 2
@@ -46,14 +47,14 @@ focus_next = NodePath("../Editor")
 focus_previous = NodePath("../Editor")
 text = "INSERT TAPE"
 flat = true
-alignment = 0
 
 [node name="Editor" type="Button" parent="VBoxContainer" unique_id=767252704]
+visible = false
 layout_mode = 2
 focus_neighbor_top = NodePath("../Play")
 focus_next = NodePath("../Play")
 focus_previous = NodePath("../Play")
-text = "   > Editor"
+text = "> Editor"
 flat = true
 alignment = 0
 
