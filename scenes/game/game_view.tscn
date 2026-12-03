@@ -5,6 +5,7 @@
 [ext_resource type="VideoStream" uid="uid://bo0j487xsnc3w" path="res://assets/Videos/boot.ogv" id="3_hh0oa"]
 [ext_resource type="Shader" uid="uid://ddqhugcwuxwof" path="res://assets/crt.gdshader" id="3_mou6v"]
 [ext_resource type="Script" uid="uid://cf8ayss7w3gkm" path="res://scenes/game/camera_rig.gd" id="4_4nubl"]
+[ext_resource type="PackedScene" uid="uid://78epaij73mdy" path="res://scenes/menu/menu.tscn" id="4_xwk0x"]
 [ext_resource type="Script" uid="uid://dulqy2hpytwee" path="res://scenes/game/rwnd.gd" id="6_8usey"]
 [ext_resource type="Script" uid="uid://n3csa7pq5iov" path="res://scenes/game/ffwd.gd" id="6_pdno7"]
 [ext_resource type="Texture2D" uid="uid://dn4lpp44t4pj0" path="res://scenes/game/Wood051_2K-PNG/Concrete012_2K-PNG/Concrete012_2K-PNG_Color.png" id="7_qy2kk"]
@@ -212,45 +213,52 @@ tracks/1/loop_wrap = true
 tracks/1/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.39869282, 1, 1, 1, 1)
 
 [sub_resource type="Animation" id="Animation_akqal"]
-length = 0.001
-tracks/0/type = "position_3d"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("RigidBody3D2")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = PackedFloat32Array(0, 1, 1.2630277, -0.803821, -0.28159332)
-tracks/1/type = "position_3d"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("RigidBody3D")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = PackedFloat32Array(0, 1, 1.0436118, 1.2970525, 0.030327737)
-
-[sub_resource type="Animation" id="Animation_fbtop"]
-resource_name = "Sticky-Note"
-length = 0.8333333
+length = 0.8333
 tracks/0/type = "position_3d"
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/path = NodePath("RigidBody3D")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/keys = PackedFloat32Array(0, 1, 1.0436118, 1.2970525, 0.030327737, 0.5566667, 1, 1.0436118, 0.051895738, 0.030327737, 0.6566667, 1, 1.0436118, 0.061002344, 0.030327737, 0.8, 1, 1.0436118, 0.055303812, 0.030327737)
-tracks/1/type = "scale_3d"
+tracks/0/keys = PackedFloat32Array(0, 1, 0.853, 0.428, 0.03, 0.14, 1, 1.06, 0.434, 0.03, 0.25, 1, 1.119, 0.414, 0.03)
+tracks/1/type = "rotation_3d"
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/path = NodePath("RigidBody3D")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/keys = PackedFloat32Array(0, 1, 1, 1, 1, 0.5566667, 1, 1, 1, 1, 0.6566667, 1, 1, 1, 1, 0.8, 1, 1, 1, 1)
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.14, 1, 42.5, 90, 0, 1, 0.25, 1, 0.5, 0.5, -0.5, 1)
+tracks/2/type = "scale_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("RigidBody3D")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array()
+
+[sub_resource type="Animation" id="Animation_qy2kk"]
+resource_name = "Sticky-Note"
+length = 0.8333
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("RigidBody3D")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.853, 0.428, 0.03, 0.14, 1, 1.06, 0.434, 0.03, 0.23333333, 1, 1.119, 0.414, 0.03, 0.53333336, 1, 1.044, 0.052, 0.03, 0.6666667, 1, 1.044, 0.061, 0.03, 0.8, 1, 1.044, 0.052, 0.03)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("RigidBody3D")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 21.269999, -95.26, 180, 1, 0.23333333, 1, 0.49266472, 0.5172521, -0.48264888, 0.5067364)
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_h3675"]
 _data = {
 &"Insert tape": SubResource("Animation_3ne1j"),
 &"RESET": SubResource("Animation_akqal"),
-&"Sticky-Note": SubResource("Animation_fbtop")
+&"Sticky-Note": SubResource("Animation_qy2kk")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q4i1q"]
@@ -564,7 +572,10 @@ size_2d_override_stretch = true
 position = Vector2(4049, -20579)
 texture = ExtResource("11_4upq2")
 
+[node name="Menu" parent="SubViewport" unique_id=2027988290 instance=ExtResource("4_xwk0x")]
+
 [node name="Game" parent="SubViewport" unique_id=830499620 instance=ExtResource("2_hh0oa")]
+visible = false
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=768047262]
 anchors_preset = 15
@@ -746,7 +757,7 @@ light_bake_mode = 0
 light_cull_mask = 4294966280
 
 [node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1627080830]
-transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 1.0436118, 0.055303812, 0.030327737)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.853, 3.6337323, 0.03)
 physics_material_override = SubResource("PhysicsMaterial_pcfsm")
 gravity_scale = 0.0
 
@@ -762,7 +773,7 @@ mesh = SubResource("PlaneMesh_1a4tb")
 surface_material_override/0 = SubResource("ShaderMaterial_mrysl")
 
 [node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=622879680]
-transform = Transform3D(0.9999863, -0.0052360375, -1.509958e-07, -0.0052360375, -0.9999863, 0, -1.5099373e-07, 7.906197e-10, -1, 1.2630277, -0.803821, -0.28159332)
+transform = Transform3D(0.9999863, -0.0052360375, -1.509958e-07, -0.0052360375, -0.9999863, 0, -1.5099373e-07, 7.906197e-10, -1, 0.9104044, 0.43436557, 0.08546981)
 physics_material_override = SubResource("PhysicsMaterial_hh0oa")
 gravity_scale = 0.0
 
@@ -811,7 +822,7 @@ shape = SubResource("BoxShape3D_q4i1q")
 transform = Transform3D(1.9999998, -1.7698164e-07, -1.7483251e-07, -1.748325e-07, -1.9998507, 0.024434002, -1.7698163e-07, -0.024434002, -1.9998507, -0.2357769, 0.00072330236, 0.25446558)
 
 [node name="Blender CRT TV Table Walnut" parent="." unique_id=715048282 instance=ExtResource("18_h3675")]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.7643734, 0.037118495, 0.026529774)
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.76118016, 0.046800792, 0.093867466)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blender CRT TV Table Walnut" unique_id=965126226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.3214064, 0)
@@ -880,7 +891,7 @@ shape = SubResource("BoxShape3D_o7a2e")
 physics_material_override = SubResource("PhysicsMaterial_oot76")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Blender CRT TV Table Plastic & Walnutglb/StaticBody3D" unique_id=1023583957]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0663109, -1.1176758, 0.03775289)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2421246, -1.1176758, 0.03775289)
 shape = SubResource("BoxShape3D_mrysl")
 
 [node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1853937270]
@@ -961,3 +972,6 @@ transform = Transform3D(-0.12, 0, -1.0490733e-08, 0, 0.12, 0, 1.0490733e-08, 0, 
 transform = Transform3D(0.12, 0, 0, 0, 0.12, 0, 0, 0, 0.12, 0.91257024, 0.1317058, 0.024982452)
 
 [connection signal="body_entered" from="Area3D4" to="RigidBody3D2" method="_on_area_3d_4_body_entered"]
+[connection signal="input_event" from="Area3D4" to="Area3D4" method="_on_input_event"]
+[connection signal="mouse_entered" from="Area3D4" to="Area3D4" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Area3D4" to="Area3D4" method="_on_mouse_exited"]

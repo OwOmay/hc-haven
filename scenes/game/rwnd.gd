@@ -5,9 +5,11 @@ var was_rewinding := false
 
 func _on_mouse_entered() -> void:
 	mouseIsHovering = true
+	Input.set_default_cursor_shape(Input.CURSOR_POINTING_HAND)
 
 func _on_mouse_exited() -> void:
 	mouseIsHovering = false
+	Input.set_default_cursor_shape(Input.CURSOR_ARROW)
 
 func _ready() -> void:
 	mouse_entered.connect(_on_mouse_entered)
@@ -29,3 +31,7 @@ func _process(delta: float) -> void:
 		was_rewinding = false
 		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 8)
 	
+
+
+func _on_area_3d_4_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
+	pass # Replace with function body.
