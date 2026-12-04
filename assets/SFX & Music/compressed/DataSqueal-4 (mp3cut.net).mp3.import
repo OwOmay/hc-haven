@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://i3xoqiefuhet"
+path="res://.godot/imported/DataSqueal-4 (mp3cut.net).mp3-dad0860a4af856645c7f1d5885daab73.mp3str"
+
+[deps]
+
+source_file="res://assets/SFX & Music/compressed/DataSqueal-4 (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/DataSqueal-4 (mp3cut.net).mp3-dad0860a4af856645c7f1d5885daab73.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c4snd356nvb2a"
+path="res://.godot/imported/DataSqueal-3.ogg-103e22d0b1d201ce2ca33294a10ac9cb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/SFX & Music/compressed/DataSqueal-3.ogg"
+dest_files=["res://.godot/imported/DataSqueal-3.ogg-103e22d0b1d201ce2ca33294a10ac9cb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -59,7 +59,7 @@ func set_devices(devices: PackedStringArray, selected_device: String) -> void:
 func set_input_setting_enabled(enabled: bool) -> void:
 	_input_setting_button.visible = not enabled
 	if not enabled:
-		_status_label.text = "Audio input is disabled in Project Settings. Enable it here, then restart Godot once."
+		_status_label.text = " input is disabled in Project Settings. Enable it here, then restart Godot once."
 
 
 func set_recording_state(recording: bool, pending: bool = false) -> void:

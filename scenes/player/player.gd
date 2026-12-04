@@ -16,6 +16,7 @@ extends CharacterBody2D
 @export var buffer_time := 0.05
 
 var inventory = []
+var jump = GlobalAudio.get_child(5)
 
 var temp_coyote := 0.0
 var temp_buffer := 0.0
@@ -82,10 +83,13 @@ func _physics_process(delta: float) -> void:
 	
 	if (is_on_floor() or temp_coyote > 0) and temp_buffer > 0:
 		velocity.y = jump_power
+		jump.play()
 		has_stopped_jump = false
 	
 	if Input.is_action_just_released("jump") and not has_stopped_jump and velocity.y < 0:
 		velocity.y -= velocity.y * 0.9
+		jump.play()
+		
 		has_stopped_jump = true
 
 	var direction := Input.get_axis("move_left", "move_right")

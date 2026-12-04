@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b7ga7nlgj1we5"
+path="res://.godot/imported/BubblingPotion-2.wav-05aaee75002a67b2abce842f7c00ce03.sample"
+
+[deps]
+
+source_file="res://assets/SFX & Music/compressed/SFX/BubblingPotion-2.wav"
+dest_files=["res://.godot/imported/BubblingPotion-2.wav-05aaee75002a67b2abce842f7c00ce03.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

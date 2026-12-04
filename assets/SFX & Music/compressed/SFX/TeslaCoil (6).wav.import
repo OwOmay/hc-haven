@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cim41xce00g6o"
+path="res://.godot/imported/TeslaCoil (6).wav-9f66a4040e10f414f9254a3139aaeb7c.sample"
+
+[deps]
+
+source_file="res://assets/SFX & Music/compressed/SFX/TeslaCoil (6).wav"
+dest_files=["res://.godot/imported/TeslaCoil (6).wav-9f66a4040e10f414f9254a3139aaeb7c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
