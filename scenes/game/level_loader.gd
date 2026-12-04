@@ -14,7 +14,10 @@ func _load_level() -> void:
 			tilemap.visible = false
 			tilemap.collision_enabled = false
 			add_child(tilemap)
+		GlobalAudio.get_child(6).play()
 
 func _ready() -> void:
 	_load_level()
+	GlobalAudio.get_child(1).play()
+	
 #This is a script for life!

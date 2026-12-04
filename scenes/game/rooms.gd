@@ -5,10 +5,11 @@ signal revert
 func _revert() -> void:
 	GlobalVars.current_time = GlobalVars.current_time - GlobalVars.time_mod
 	GlobalVars.cancel_move = true
-	GlobalAudio.get_child(1).play()
+	#GlobalAudio.get_child(1).play()
 
 func _change_room() -> void:
 	position = -GlobalVars.screen_coord * Vector2(640, 480)
+	GlobalAudio.get_child(4).play()
 
 func _ready() -> void:
 	WorldStateHandler.gameStateMachine.on_transition_to_String("Screen_Change_Left", call_deferred.bind("_change_room"))

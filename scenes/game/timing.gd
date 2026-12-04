@@ -23,7 +23,9 @@ func _ready() -> void:
 		camera3D = $"../../../../../CameraRig/Camera3D"
 	cameraShakeNoise = FastNoiseLite.new()
 	cameraShakeNoise.frequency = 0.05
-	get_parent().get_parent().revert.connect(_revert)
+	var rooms_node = get_parent().get_parent()
+	if rooms_node and rooms_node.has_signal("revert"):
+		rooms_node.revert.connect(_revert)
 
 func _enable() -> void:
 	show()
@@ -44,7 +46,10 @@ func _disable() -> void:
 	#camera3D.v_offset = cameraOffset
 	
 	
-
+func _trigger_revert() -> void:
+	var rooms_node = get_parent().get_parent()
+	if rooms_node and rooms_node.has_signal("revert"):
+		rooms_node.revert.emit()
 func _process(_delta: float) -> void:
 	previous_shown = visible
 	if floorf(GlobalVars.current_time) <= max_time and ceilf(GlobalVars.current_time) >= min_time:
@@ -76,12 +81,12 @@ func _process(_delta: float) -> void:
 			get_cell_tile_data(local_to_map(to_local(GlobalVars.player.global_position) + Vector2(0, 6)))
 		]
 		if results.size() > 0:
-			get_parent().get_parent().revert.emit()
+			_trigger_revert()
 		else:
 			for cell in cells:
 				if cell:
 					if cell.get_collision_polygons_count(0) > 0:
-						get_parent().get_parent().revert.emit()
+						_trigger_revert()
 						break
 	else:
 		if visible:

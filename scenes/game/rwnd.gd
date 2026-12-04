@@ -2,6 +2,7 @@ extends Area3D
 
 var mouseIsHovering: bool = false
 var was_rewinding := false
+var RWND_sfx = GlobalAudio.get_child(2)
 
 func _on_mouse_entered() -> void:
 	mouseIsHovering = true
@@ -14,24 +15,28 @@ func _on_mouse_exited() -> void:
 func _ready() -> void:
 	mouse_entered.connect(_on_mouse_entered)
 	mouse_exited.connect(_on_mouse_exited)
+	RWND_sfx.volume_db = -80.0
+	RWND_sfx.play()
 
 func _process(delta: float) -> void:
-	if (((mouseIsHovering && Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT)) or Input.is_action_pressed("rwnd")) and GlobalVars.current_time > GlobalVars.unlocked_start) and not GlobalVars.cancel_move:
+	var is_RWNDing: bool = (((mouseIsHovering && Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT)) or Input.is_action_pressed("rwnd")) and GlobalVars.current_time > GlobalVars.unlocked_start) and not GlobalVars.cancel_move
+	if is_RWNDing:
 		GlobalVars.time_mod = -1
 		was_rewinding = true
 		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", -64)
+		RWND_sfx.volume_db = 0.0
+		#elif not RWND_sfx.playing:
+			#RWND_sfx.play()
 		if GlobalVars.current_time - GlobalVars.time_step * delta >= GlobalVars.unlocked_start:
 			GlobalVars.current_time -= GlobalVars.time_step * delta
 		else:
 			GlobalVars.current_time = GlobalVars.unlocked_start
 		if is_equal_approx(GlobalVars.current_time, GlobalVars.unlocked_start):
-			GlobalAudio.get_node("RWND").play()
-	elif was_rewinding:
-		GlobalVars.time_mod = 0
-		was_rewinding = false
-		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 8)
-	
-
-
-func _on_area_3d_4_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
-	pass # Replace with function body.
+			GlobalAudio.get_child(6).play()
+	else:
+		
+		RWND_sfx.volume_db = -80.0
+		if was_rewinding:
+			GlobalVars.time_mod = 0
+			was_rewinding = false
+			$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 8)

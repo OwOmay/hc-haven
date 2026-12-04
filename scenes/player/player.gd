@@ -76,19 +76,21 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump"):
 		if is_on_floor() or temp_coyote > 0:
 			temp_coyote = 0
+			jump.play()
 			velocity.y = jump_power
 			has_stopped_jump = false
+			jump.play()
 		else:
 			temp_buffer = buffer_time
 	
 	if (is_on_floor() or temp_coyote > 0) and temp_buffer > 0:
 		velocity.y = jump_power
-		jump.play()
+		#jump.play()
 		has_stopped_jump = false
 	
 	if Input.is_action_just_released("jump") and not has_stopped_jump and velocity.y < 0:
 		velocity.y -= velocity.y * 0.9
-		jump.play()
+		#jump.play()
 		
 		has_stopped_jump = true
 

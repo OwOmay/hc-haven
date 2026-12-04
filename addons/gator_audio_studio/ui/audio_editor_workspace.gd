@@ -5315,4 +5315,3 @@ func _route_editor_shortcut(event: InputEvent) -> bool:
 	if handled:
 		viewport.set_input_as_handled()
 	return handled
-

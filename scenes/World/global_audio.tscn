@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://d0nho48ab5hom" path="res://scenes/World/global_audio.gd" id="1_y08qo"]
 [ext_resource type="AudioStream" uid="uid://b8q3dgm2htxr8" path="res://assets/SFX & Music/compressed/SFX/TeslaCoil (3).wav" id="2_7wvb6"]
 [ext_resource type="AudioStream" uid="uid://b7ga7nlgj1we5" path="res://assets/SFX & Music/compressed/SFX/BubblingPotion-2.wav" id="3_7wvb6"]
+[ext_resource type="AudioStream" uid="uid://o6cn33lwpsny" path="res://assets/SFX & Music/compressed/SFX/CoinDrop1.wav" id="3_nvp7i"]
+[ext_resource type="AudioStream" uid="uid://0fhahxjcd0mq" path="res://assets/SFX & Music/compressed/SFX/CoinDrop1 (2).wav" id="4_qmto7"]
 
 [node name="GlobalAudio" type="Node" unique_id=1121630253]
 script = ExtResource("1_y08qo")
@@ -13,20 +15,29 @@ script = ExtResource("1_y08qo")
 
 [node name="FFWD" type="AudioStreamPlayer" parent="." unique_id=514518303]
 stream = ExtResource("2_7wvb6")
-volume_db = 16.42
-pitch_scale = 0.6
+volume_db = -10.866
+pitch_scale = 1.66
+autoplay = true
 script = ExtResource("1_y08qo")
 
 [node name="RWND" type="AudioStreamPlayer" parent="." unique_id=1065591857]
+stream = ExtResource("2_7wvb6")
+volume_db = -7.96
+pitch_scale = 1.38
 
 [node name="REVERT" type="AudioStreamPlayer" parent="." unique_id=133738354]
 volume_db = -17.333
 
 [node name="Transition" type="AudioStreamPlayer" parent="." unique_id=287890041]
-volume_db = -34.586
-pitch_scale = 0.9
+stream = ExtResource("3_nvp7i")
+volume_db = 1.905
+pitch_scale = 0.82
 
 [node name="Jump" type="AudioStreamPlayer" parent="." unique_id=952753777]
 stream = ExtResource("3_7wvb6")
 volume_db = 7.41
 pitch_scale = 1.78
+
+[node name="Limit" type="AudioStreamPlayer" parent="." unique_id=786322654]
+stream = ExtResource("4_qmto7")
+pitch_scale = 1.3
