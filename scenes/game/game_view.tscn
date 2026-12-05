@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://doe88bqv2qux2" path="res://scenes/game/Untitled design (36).png" id="21_1a4tb"]
 [ext_resource type="Texture2D" uid="uid://by38amp24jo45" path="res://scenes/game/Paper_HandmadePaper_01_roughness.jpg" id="23_0no0k"]
 [ext_resource type="Texture2D" uid="uid://chsq3qkrx2u4w" path="res://scenes/game/Untitled Design (40).png" id="24_fbtop"]
+[ext_resource type="AudioStream" uid="uid://c1fsbbafffjit" path="res://assets/SFX & Music/Circle of Times.ogg" id="28_qy2kk"]
 [ext_resource type="PackedScene" uid="uid://bfxc2phq0050x" path="res://button_crt_tvE.tscn" id="29_qy2kk"]
 [ext_resource type="Script" uid="uid://b5nna2txhjddv" path="res://scenes/game/TimeLineScript.gd" id="30_qy2kk"]
 [ext_resource type="PackedScene" uid="uid://bgvf3e0pps5a2" path="res://button_crt_tv A.tscn" id="30_xwk0x"]
@@ -721,7 +722,7 @@ mesh = SubResource("PlaneMesh_stlee")
 surface_material_override/0 = SubResource("StandardMaterial3D_xwk0x")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=863124631]
-transform = Transform3D(0.009624492, -0.15300807, 0.98817813, -0.050780572, 0.986874, 0.15330073, -0.9986635, -0.051655687, 0.0017283234, 2.117351, 0.21094078, -0.025)
+transform = Transform3D(0.009624492, -0.15300807, 0.98817813, -0.050780572, 0.986874, 0.15330073, -0.9986635, -0.051655687, 0.0017283234, 2.117, 0.211, 0)
 light_color = Color(1, 0.7490196, 0.7019608, 1)
 light_energy = 1.018
 light_specular = 0.0
@@ -757,7 +758,7 @@ light_bake_mode = 0
 light_cull_mask = 4294966280
 
 [node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1627080830]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.853, 3.5521767, 0.03)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.853, 0.428, 0.03)
 physics_material_override = SubResource("PhysicsMaterial_pcfsm")
 gravity_scale = 0.0
 
@@ -822,7 +823,7 @@ shape = SubResource("BoxShape3D_q4i1q")
 transform = Transform3D(1.9999998, -1.7698164e-07, -1.7483251e-07, -1.748325e-07, -1.9998507, 0.024434002, -1.7698163e-07, -0.024434002, -1.9998507, -0.2357769, 0.00072330236, 0.25446558)
 
 [node name="Blender CRT TV Table Walnut" parent="." unique_id=715048282 instance=ExtResource("18_h3675")]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.76118016, 0.046800792, 0.093867466)
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.761, 0.047, 0.02)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Blender CRT TV Table Walnut" unique_id=965126226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.3214064, 0)
@@ -946,9 +947,14 @@ color = Color(0.65578943, 0, 0.10436884, 1)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1788215185]
 stream = ExtResource("32_pj27m")
-volume_db = -5.377
+volume_db = -5.0
 pitch_scale = 0.92
 autoplay = true
+
+[node name="Enter" type="AudioStreamPlayer" parent="." unique_id=312652243]
+stream = ExtResource("28_qy2kk")
+volume_db = -10.0
+pitch_scale = 0.92
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1223433430]
 transform = Transform3D(-1, 0, 8.742286e-08, 0, 1, 0, -8.742286e-08, 0, -1, 1.5948055, 0.0004130453, -0.31380463)

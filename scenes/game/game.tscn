@@ -13,16 +13,26 @@
 [ext_resource type="Resource" uid="uid://l2atj8b108a1" path="res://data/Descents.tres" id="7_pg2xm"]
 [ext_resource type="Resource" uid="uid://eq3n2q02xa02" path="res://data/Descenting.tres" id="8_gc57s"]
 [ext_resource type="Resource" uid="uid://d0ka4hdjdhkk4" path="res://data/Final.tres" id="9_8b66f"]
+[ext_resource type="Resource" uid="uid://d2cf562tv7y0u" path="res://data/1.tres" id="10_1iff4"]
 [ext_resource type="Resource" uid="uid://rll0hrkri6yg" path="res://data/Begin.tres" id="10_3jaai"]
 [ext_resource type="Script" uid="uid://bq040xo00kg0o" path="res://scenes/game/level_loader.gd" id="10_ftsea"]
+[ext_resource type="Resource" uid="uid://b1t4hxfyxge1u" path="res://data/2.tres" id="11_4vuph"]
 [ext_resource type="FontFile" uid="uid://dohuail428wwy" path="res://assets/VCR_OSD.ttf" id="11_kp23o"]
 [ext_resource type="Script" uid="uid://dvsqagq6h1ok7" path="res://scenes/game/label.gd" id="12_5jirj"]
 [ext_resource type="Script" uid="uid://jn7xhrejc174" path="res://scenes/editor/screen.gd" id="12_pg2xm"]
+[ext_resource type="Resource" uid="uid://cd5r7asf637xn" path="res://data/3.tres" id="12_wdnak"]
 [ext_resource type="Resource" uid="uid://djbue2o5tcjx1" path="res://data/2_1.tres" id="13_5v6r0"]
 [ext_resource type="Script" uid="uid://bg0uehj38ouvt" path="res://scenes/editor/level.gd" id="13_gc57s"]
-[ext_resource type="Resource" uid="uid://cwsptklltyg3b" path="res://data/Intro.tres" id="14_pg2xm"]
+[ext_resource type="Resource" uid="uid://cthgfg03n3v5j" path="res://data/4.tres" id="13_h48ew"]
+[ext_resource type="Resource" uid="uid://c0hjxdeii3cgj" path="res://data/Intro.tres" id="14_pg2xm"]
+[ext_resource type="Resource" uid="uid://4d2swqisnst6" path="res://data/Ends of Life.tres" id="15_fty5b"]
 [ext_resource type="Resource" uid="uid://dnnyd64ynpb3" path="res://data/Descent.tres" id="15_gc57s"]
+[ext_resource type="Resource" uid="uid://2mlrw6rfegmt" path="res://data/Key_Drop.tres" id="16_firvq"]
+[ext_resource type="Resource" uid="uid://bklpwueu8cyop" path="res://data/5.tres" id="16_l2dhg"]
+[ext_resource type="Resource" path="res://data/Endinga.tres" id="18_fydea"]
 [ext_resource type="Script" uid="uid://b5nna2txhjddv" path="res://scenes/game/TimeLineScript.gd" id="18_uyinl"]
+[ext_resource type="Resource" path="res://data/Or Is It.tres" id="19_af6p5"]
+[ext_resource type="Resource" uid="uid://bq5u5admlgoq5" path="res://data/Finales.tres" id="20_8krtj"]
 
 [sub_resource type="Resource" id="Resource_66ph3"]
 script = ExtResource("12_pg2xm")
@@ -203,7 +213,122 @@ level = ExtResource("9_8b66f")
 [node name="0_12" type="Node2D" parent="Rooms" unique_id=325778003]
 position = Vector2(0, 5760)
 script = ExtResource("10_ftsea")
+level = ExtResource("10_1iff4")
+
+[node name="1_12" type="Node2D" parent="Rooms" unique_id=1939845104]
+position = Vector2(640, 5760)
+script = ExtResource("10_ftsea")
+level = ExtResource("11_4vuph")
+
+[node name="1_13" type="Node2D" parent="Rooms" unique_id=1281768849]
+position = Vector2(1280, 5760)
+script = ExtResource("10_ftsea")
+level = ExtResource("11_4vuph")
+
+[node name="1_14" type="Node2D" parent="Rooms" unique_id=452734409]
+position = Vector2(1920, 5760)
+script = ExtResource("10_ftsea")
+level = ExtResource("12_wdnak")
+
+[node name="1_15" type="Node2D" parent="Rooms" unique_id=1566287092]
+position = Vector2(2560, 5760)
+script = ExtResource("10_ftsea")
+level = ExtResource("12_wdnak")
+
+[node name="1_11" type="Node2D" parent="Rooms" unique_id=2111563996]
+position = Vector2(640, 5280)
+script = ExtResource("10_ftsea")
+level = ExtResource("11_4vuph")
+
+[node name="0_13" type="Node2D" parent="Rooms" unique_id=744711976]
+position = Vector2(0, 6240)
+script = ExtResource("10_ftsea")
 level = ExtResource("10_3jaai")
+
+[node name="0_14" type="Node2D" parent="Rooms" unique_id=2112449019]
+position = Vector2(0, 6240)
+script = ExtResource("10_ftsea")
+level = ExtResource("10_3jaai")
+
+[node name="0_15" type="Node2D" parent="Rooms" unique_id=1623451680]
+position = Vector2(2560, 6720)
+script = ExtResource("10_ftsea")
+level = ExtResource("13_h48ew")
+
+[node name="0_17" type="Node2D" parent="Rooms" unique_id=224218592]
+position = Vector2(2560, 6720)
+script = ExtResource("10_ftsea")
+level = ExtResource("13_h48ew")
+
+[node name="0_16" type="Node2D" parent="Rooms" unique_id=516010102]
+position = Vector2(2560, 7685)
+script = ExtResource("10_ftsea")
+level = ExtResource("15_gc57s")
+
+[node name="0_18" type="Node2D" parent="Rooms" unique_id=600522200]
+position = Vector2(2560, 8650)
+script = ExtResource("10_ftsea")
+level = ExtResource("8_gc57s")
+
+[node name="0_19" type="Node2D" parent="Rooms" unique_id=1676827968]
+position = Vector2(2560, 9615)
+script = ExtResource("10_ftsea")
+level = ExtResource("8_gc57s")
+
+[node name="0_20" type="Node2D" parent="Rooms" unique_id=1963808640]
+position = Vector2(2560, 10580)
+script = ExtResource("10_ftsea")
+level = ExtResource("7_pg2xm")
+
+[node name="0_21" type="Node2D" parent="Rooms" unique_id=2009421000]
+position = Vector2(2560, 11545)
+script = ExtResource("10_ftsea")
+level = ExtResource("9_8b66f")
+
+[node name="0_22" type="Node2D" parent="Rooms" unique_id=1824908597]
+position = Vector2(2560, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("15_fty5b")
+
+[node name="0_24" type="Node2D" parent="Rooms" unique_id=1838388803]
+position = Vector2(1280, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("16_firvq")
+
+[node name="0_25" type="Node2D" parent="Rooms" unique_id=2147134762]
+position = Vector2(1920, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("16_firvq")
+
+[node name="0_23" type="Node2D" parent="Rooms" unique_id=450759204]
+position = Vector2(3200, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("16_l2dhg")
+
+[node name="0_26" type="Node2D" parent="Rooms" unique_id=1408341577]
+position = Vector2(3840, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("16_l2dhg")
+
+[node name="0_27" type="Node2D" parent="Rooms" unique_id=464455501]
+position = Vector2(4480, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("16_l2dhg")
+
+[node name="0_28" type="Node2D" parent="Rooms" unique_id=2011310958]
+position = Vector2(5120, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("18_fydea")
+
+[node name="0_29" type="Node2D" parent="Rooms" unique_id=514488480]
+position = Vector2(6400, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("19_af6p5")
+
+[node name="0_30" type="Node2D" parent="Rooms" unique_id=822116578]
+position = Vector2(7680, 12510)
+script = ExtResource("10_ftsea")
+level = ExtResource("20_8krtj")
 
 [node name="1_0" type="Node2D" parent="Rooms" unique_id=1636165819]
 position = Vector2(640, 0)
@@ -353,7 +478,7 @@ shape = SubResource("RectangleShape2D_c6soh")
 [node name="@Node2D@170863" type="Node2D" parent="Rooms" unique_id=1637210435]
 
 [node name="Player" parent="." unique_id=1515075836 instance=ExtResource("1_sul5r")]
-position = Vector2(116, 248)
+position = Vector2(116, 244)
 
 [node name="Label" type="Label" parent="." unique_id=1459757341]
 visible = false

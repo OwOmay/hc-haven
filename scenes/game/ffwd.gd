@@ -27,7 +27,7 @@ func _process(delta: float) -> void:
 		was_forward = true
 		$"../../SubViewport/ColorRect".material.set_shader_parameter("roll_speed", 64)
 		#sfx.play()
-		sfx.volume_db = -10.0
+		sfx.volume_db = 0.0
 		#GlobalAudio.get_child(1).play()
 		if GlobalVars.current_time + GlobalVars.time_step * delta <= GlobalVars.unlocked_end:
 			GlobalVars.current_time += GlobalVars.time_step * delta

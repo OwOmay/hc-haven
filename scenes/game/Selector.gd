@@ -4,6 +4,8 @@ extends Area3D
 
 @onready var entry_point: Marker3D = $EntryPoint
 @onready var insert_sfx: AudioStreamPlayer = $InsertSFX
+@onready var audioMenu: AudioStreamPlayer = $"../AudioStreamPlayer"
+@onready var beginSFX: AudioStreamPlayer = $"../Enter"
 @onready var collision_shape: CollisionShape3D = $CollisionShape3D
 @onready var game: CanvasItem = $"../SubViewport/Game"
 @onready var menu: CanvasItem = $"../SubViewport/Menu"
@@ -18,10 +20,10 @@ var original_parent: Node
 var is_ejecting := false
 
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	body_entered.connect(_on_body_entered) # Replace with function body.
-
 
 
 
@@ -35,11 +37,15 @@ func _on_body_entered(body: Node3D) -> void:
 		current_transform = body.global_transform
 		original_transform = body.global_transform
 		print("Level Selected!")
+		#beginSFX.stream = load("res://assets/SFX & Music/Injustice Parables.ogg")
+		
 		
 		_has_switched = true
 		
 		body.freeze = true
 		insert_sfx.play()
+		beginSFX.play()
+		audioMenu.stop()
 		await get_tree().create_timer(.1).timeout
 		body.reparent(self, true)
 		var tweens := create_tween().set_parallel(true).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
@@ -53,6 +59,7 @@ func _on_body_entered(body: Node3D) -> void:
 		
 		_show(game, menu)
 		anim_player.play("Sticky-Note")
+		
 		
 		#get_tree().call_deferred("change_scene_to_file", "res://scenes/game/game_view.tscn")
 		print("selected Anim")
@@ -105,6 +112,9 @@ func _on_input_event(_camera: Node, event: InputEvent, _position: Vector3, _norm
 			
 			_show(menu, game)
 			anim_player.play_backwards("Sticky-Note")
+			beginSFX.stop()
+			audioMenu.play()
+			
 				
 func _on_mouse_exited() -> void:
 			Input.set_default_cursor_shape(Input.CURSOR_ARROW)

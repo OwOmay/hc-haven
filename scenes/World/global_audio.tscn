@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://b7ga7nlgj1we5" path="res://assets/SFX & Music/compressed/SFX/BubblingPotion-2.wav" id="3_7wvb6"]
 [ext_resource type="AudioStream" uid="uid://o6cn33lwpsny" path="res://assets/SFX & Music/compressed/SFX/CoinDrop1.wav" id="3_nvp7i"]
 [ext_resource type="AudioStream" uid="uid://0fhahxjcd0mq" path="res://assets/SFX & Music/compressed/SFX/CoinDrop1 (2).wav" id="4_qmto7"]
+[ext_resource type="AudioStream" uid="uid://c1y5bk3yblbab" path="res://assets/SFX & Music/Injustice Parables.ogg" id="6_3eo50"]
 
 [node name="GlobalAudio" type="Node" unique_id=1121630253]
 script = ExtResource("1_y08qo")
@@ -16,7 +17,7 @@ script = ExtResource("1_y08qo")
 [node name="FFWD" type="AudioStreamPlayer" parent="." unique_id=514518303]
 stream = ExtResource("2_7wvb6")
 volume_db = -10.866
-pitch_scale = 1.66
+pitch_scale = 1.62
 autoplay = true
 script = ExtResource("1_y08qo")
 
@@ -41,3 +42,10 @@ pitch_scale = 1.78
 [node name="Limit" type="AudioStreamPlayer" parent="." unique_id=786322654]
 stream = ExtResource("4_qmto7")
 pitch_scale = 1.3
+
+[node name="Cues" type="AudioStreamPlayer" parent="." unique_id=143977121]
+stream = ExtResource("6_3eo50")
+volume_db = -5.377
+pitch_scale = 0.92
+stream_paused = true
+parameters/looping = true
